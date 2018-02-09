@@ -1,4 +1,3 @@
-# Microbes and Math NCSSM Miniterm 2018
 
 ## Teaching Teams
 
