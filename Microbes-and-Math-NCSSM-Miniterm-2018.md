@@ -1,7 +1,7 @@
 
-## Teaching Teams
+# Teaching Teams
 
-### Duke 
+## Duke 
   * Amy Schmid - PI
   * Mar Martinez - Postdoc in Schmid lab
   * Cynthia Darnell - Postdoc in Schmid lab
@@ -14,7 +14,7 @@
   * Monique Williams - Chemistry
  
 
-## Assigned Readings
+# Assigned Readings
 
  * Todor H, Dulmage K, Gillum N, Bain JR, Muehlbauer MJ, Schmid AK. 2015. A transcription factor links growth rate and metabolism in the hypersaline adapted archaeon _Halobacterium salinarum_. [Molecular Microbiology 93(6):1172-82](http://onlinelibrary.wiley.com/doi/10.1111/mmi.12726/abstract;jsessionid=AD6D9BCEE17203ECA3C78BC4E40E75F0.f03t02)
 
