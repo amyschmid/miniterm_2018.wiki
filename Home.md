@@ -1,14 +1,18 @@
-## 2016 Duke Team
-  * Amy Schmid
-  * Mar Martinez
-  * Cynthia Darnell
-  * Rylee Hackley
-  * Katie Jacobs
-  * Cullen Roth
+# Microbes and Math NCSSM Miniterm 2018
+
+## Teaching Teams
+
+### Duke 
+  * Amy Schmid - PI
+  * Mar Martinez - Postdoc in Schmid lab
+  * Cynthia Darnell - Postdoc in Schmid lab
+  * Rylee Hackley - Grad student in Genetics Program
+  * Katie Jacobs - Grad student in Genetics Program
+  * Cullen Roth - Grad student in Genetics Program
 
 ## NCSSM team
-  * Amy Sheck
-  * Monique Williams
+  * Amy Sheck - Biology and Dean
+  * Monique Williams - Chemistry
  
 
 ## Assigned Readings
