@@ -8,7 +8,7 @@
   * Rylee Hackley - Grad student in Genetics Program
   * Katie Jacobs - Grad student in Genetics Program
   * Cullen Roth - Grad student in Genetics Program
-  * Angie Vreugdenhil - Schmid lab technician / manager
+  * Angie Vreugdenhil - Schmid lab Associate in Research
 
 ## NCSSM team
   * Amy Sheck - Biology and Dean
