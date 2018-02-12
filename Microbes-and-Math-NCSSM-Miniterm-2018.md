@@ -11,8 +11,9 @@
   * Angie Vreugdenhil - Schmid lab Associate in Research
 
 ## NCSSM team
-  * Amy Sheck - Biology and Dean
-  * Monique Williams - Chemistry
+  * Amy Sheck - Biology Faculty and Dean
+  * Megan Aldrup-MacDonald - Biology Faculty
+  * Jonathan Bennett - Physics Faculty
  
 
 # Assigned Readings
