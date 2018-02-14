@@ -73,7 +73,8 @@
   * Morning: Introduction to ImageJ and MicrobeJ microscopy analysis (Katie)
     * [MicrobeJ and ImageJ documentation](file path)
   * Afternoon: Microscopy image analysis and quantitation (Katie)
-    * [Halobacterium Microscopy images](file path)
+    * [Haloferax images - AM group](https://drive.google.com/drive/folders/1TrkP-GXjDPMKIMess4okgRsDQ6BKw4ME?usp=sharing)
+    * [Haloferax images - PM group](https://drive.google.com/drive/folders/1aOHf9Gc-iPM5KPsqLHzcDz0q3IcpkVdo?usp=sharing)
   * Homework
     - Finish microscopy analysis
 
