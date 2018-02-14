@@ -54,7 +54,7 @@
   * Homework
       - [Download Python and Jupyter](links from Cullen)
       - [Complete Python tutorial](file link from Cullen)
-      - Download and install [ImageJ (Fiji)](https://fiji.sc/) and [MicrobeJ](http://www.microbej.com/)
+      - Download and install [ImageJ (Fiji)](https://fiji.sc/) and [MicrobeJ](http://www.microbej.com/) for quantitation of single cell shapes and sizes.
 
 
 ## Mon, Feb 19
