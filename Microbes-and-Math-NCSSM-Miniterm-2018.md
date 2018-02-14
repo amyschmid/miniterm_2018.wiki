@@ -49,11 +49,12 @@
 
 ## Fri, Feb 16
 
-  * Morning: Experimental setup - microscopy and bioscreen (Cynthia, Mar, Angie) [@DUKE]
-  * Afternoon: Experimental Setup - CFU plating and bioscreen (Cynthia, Mar, Angie) [@DUKE]
+  * Morning: Experimental setup - CFU plating and microscopy (Cynthia) and bioscreen (Mar and Angie) [@DUKE]
+  * Afternoon: Experimental Setup - CFU plating and microscopy (Cynthia) and bioscreen (Mar and Angie) [@DUKE]
   * Homework
       - [Download Python and Jupyter](links from Cullen)
       - [Complete Python tutorial](file link from Cullen)
+      - [Download ImageJ (Fiji) and MicrobeJ)(https://fiji.sc/)(http://www.microbej.com/)
 
 
 ## Mon, Feb 19
@@ -70,7 +71,6 @@
 ## Tue, Feb 20
  
   * Morning: Introduction to ImageJ and MicrobeJ microscopy analysis (Katie)
-    * Download and install the [MicrobeJ](URL)
     * [MicrobeJ and ImageJ documentation](file path)
   * Afternoon: Microscopy image analysis and quantitation (Katie)
     * [Halobacterium Microscopy images](file path)
