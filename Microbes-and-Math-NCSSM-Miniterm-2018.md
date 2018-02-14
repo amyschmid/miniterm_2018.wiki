@@ -46,7 +46,7 @@
   * Morning: Experimental setup - CFU plating and microscopy (Cynthia) and bioscreen (Mar and Angie) [@DUKE]
   * Afternoon: Experimental Setup - CFU plating and microscopy (Cynthia) and bioscreen (Mar and Angie) [@DUKE]
   * Homework
-      - [Download Python and Jupyter](https://github.com/amyschmid/miniterm_2018/raw/master/downloading_python)
+      - [Download and install Python and Jupyter](https://github.com/amyschmid/miniterm_2018/raw/master/downloading_python)
       - [Complete Python tutorial](https://github.com/amyschmid/miniterm_2018/raw/master/Intro-Numerical-Computing-Python.pdf)
       - Download and install [ImageJ (Fiji)](https://fiji.sc/) and [MicrobeJ](http://www.microbej.com/) for quantitation of single cell shapes and sizes.
 
