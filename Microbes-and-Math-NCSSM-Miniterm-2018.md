@@ -46,7 +46,7 @@
   * Morning: Experimental setup - CFU plating and microscopy (Cynthia) and bioscreen (Mar and Angie) [@DUKE]
   * Afternoon: Experimental Setup - CFU plating and microscopy (Cynthia) and bioscreen (Mar and Angie) [@DUKE]
   * Homework
-      - [Download Python and Jupyter]()
+      - [Download Python and Jupyter](https://github.com/amyschmid/miniterm_2018/raw/master/downloading_python)
       - [Complete Python tutorial](https://github.com/amyschmid/miniterm_2018/raw/master/Intro-Numerical-Computing-Python.pdf)
       - Download and install [ImageJ (Fiji)](https://fiji.sc/) and [MicrobeJ](http://www.microbej.com/) for quantitation of single cell shapes and sizes.
 
@@ -54,7 +54,7 @@
 ## Mon, Feb 19
 
   * Morning: Jupyter tutorial and Analysis of growth data I (Cullen)
-      - [Python tutorial](file link from Cullen)
+      - [Jupyter notebook for analysis]()
       - [Data you'll need for tutorial](https://github.com/amyschmid/miniterm_2018/raw/master/test_data.xlsx)
   * Afternoon: Analysis of growth data II and CFU counting (Cullen, Rylee)
       - [Halobacterium Growth Data group 1](file link)
