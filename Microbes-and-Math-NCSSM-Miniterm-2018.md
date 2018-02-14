@@ -54,8 +54,8 @@
 ## Mon, Feb 19
 
   * Morning: Jupyter tutorial and Analysis of growth data I (Cullen)
-      - [Jupyter notebook for analysis]()
-      - [Data you'll need for tutorial](https://github.com/amyschmid/miniterm_2018/raw/master/test_data.xlsx)
+      - [Jupyter notebook for analysis](https://github.com/amyschmid/miniterm_2018/raw/master/Modeling%20Microbial%20Growth.ipynb)
+      - [Test dataset to get you started](https://github.com/amyschmid/miniterm_2018/raw/master/test_data.xlsx)
   * Afternoon: Analysis of growth data II and CFU counting (Cullen, Rylee)
       - [Halobacterium Growth Data group 1](file link)
       - [Halobacterium Growth Data group 2](file link)
