@@ -25,7 +25,7 @@
 ## Reading Guides
 
  * [Reading Guide, Todor et al., 2015](https://github.com/amyschmid/miniterm_2018/raw/master/Todor%20et%20al%20Reading%20Guide.docx)
- * [Reading Guide, Zwietering et al., 1990](https://github.com/amyschmid/miniterm_2018/raw/master/...doc)
+ * [Reading Guide, Zwietering et al., 1990](https://github.com/amyschmid/miniterm_2018/raw/master/Zwietering%20et%20al%20Reading%20Guide.docx)
 
 
 ## Other useful documents
