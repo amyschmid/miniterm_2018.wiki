@@ -54,7 +54,7 @@
   * Homework
       - [Download Python and Jupyter](links from Cullen)
       - [Complete Python tutorial](file link from Cullen)
-      - [Download ImageJ (Fiji) and MicrobeJ)(https://fiji.sc/)(http://www.microbej.com/)
+      - [Download ImageJ (Fiji)](https://fiji.sc/) and [MicrobeJ](http://www.microbej.com/)
 
 
 ## Mon, Feb 19
