@@ -55,7 +55,7 @@
 
   * Morning: Jupyter tutorial and Analysis of growth data I (Cullen)
       - [Jupyter notebook for analysis](https://github.com/amyschmid/miniterm_2018/raw/master/Modeling%20Microbial%20Growth.ipynb)
-        The link above is json code and contains all of the jupyter notebook cells. Right click or control click and choose "save as" or follow the link and copy the text into a file and name it with the extension ipynb.
+      - The link above is json code and contains all of the jupyter notebook cells. Right click or control click and choose "save as" or follow the link and copy the text into a file and name it with the extension ipynb.
       - [Test dataset to get you started](https://github.com/amyschmid/miniterm_2018/raw/master/test_data.xlsx)
   * Afternoon: Analysis of growth data II and CFU counting (Cullen, Rylee)
       - [Halobacterium Growth Data group 1](file link)
