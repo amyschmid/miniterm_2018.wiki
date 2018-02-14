@@ -28,12 +28,6 @@
  * [Reading Guide, Zwietering et al., 1990](https://github.com/amyschmid/miniterm_2018/raw/master/Zwietering%20et%20al%20Reading%20Guide.docx)
 
 
-## Other useful documents
-
- * 
- * 
-
-
 # Schedule - start at 9:00 am unless otherwise noted
 
 ## Wed, Feb 14
@@ -52,8 +46,8 @@
   * Morning: Experimental setup - CFU plating and microscopy (Cynthia) and bioscreen (Mar and Angie) [@DUKE]
   * Afternoon: Experimental Setup - CFU plating and microscopy (Cynthia) and bioscreen (Mar and Angie) [@DUKE]
   * Homework
-      - [Download Python and Jupyter](links from Cullen)
-      - [Complete Python tutorial](file link from Cullen)
+      - [Download Python and Jupyter]()
+      - [Complete Python tutorial]()
       - Download and install [ImageJ (Fiji)](https://fiji.sc/) and [MicrobeJ](http://www.microbej.com/) for quantitation of single cell shapes and sizes.
 
 
@@ -61,7 +55,7 @@
 
   * Morning: Jupyter tutorial and Analysis of growth data I (Cullen)
       - [Python tutorial](file link from Cullen)
-      - [Tutorial in MatLab](https://github.com/magwenelab/mini-term-2016/raw/master/Matlab_Tutorial.pdf)
+      - [Data you'll need for tutorial]()
   * Afternoon: Analysis of growth data II and CFU counting (Cullen, Rylee)
       - [Halobacterium Growth Data group 1](file link)
       - [Halobacterium Growth Data group 2](file link)
