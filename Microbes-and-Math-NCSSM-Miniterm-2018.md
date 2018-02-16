@@ -53,7 +53,7 @@
 
 ## Mon, Feb 19
 
-  * Morning: Jupyter tutorial and Analysis of growth data I (Cullen)
+  * Morning: Jupyter tutorial and Analysis of growth data I (Cullen, Rylee)
       - [Jupyter notebook for analysis](https://github.com/amyschmid/miniterm_2018/raw/master/Modeling%20Microbial%20Growth.ipynb)
       -- This link is json code and contains all of the jupyter notebook cells. To download, right click or control click and choose "save as" or follow the link and copy the text into a file and name it with the extension ipynb.
       - [Test dataset to get you started](https://github.com/amyschmid/miniterm_2018/raw/master/test_data.xlsx)
@@ -84,8 +84,8 @@
 
 ## Thur, Feb 22
 
-  * Morning: Work on posters (Cullen)
-  * Afternoon: Work on posters (Rylee
+  * Morning: Work on posters (Rylee)
+  * Afternoon: Work on posters (Cullen)
   * Homework
     - Finish your poster by midnight (Confirm with Dr. Sheck)
 
