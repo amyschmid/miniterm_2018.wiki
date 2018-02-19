@@ -93,4 +93,4 @@
     - Finish your poster by midnight (Confirm with Dr. Sheck)
 
 ## Fri, Feb 23
-  * Poster session -  pm, NCSSM (room location)
+  * Poster session -  1:30 - 3:00 pm, NCSSM (main hallway)
