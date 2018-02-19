@@ -57,16 +57,15 @@
       - [Jupyter notebook for analysis](https://github.com/amyschmid/miniterm_2018/raw/master/Modeling%20Microbial%20Growth.ipynb)
       -- This link is json code and contains all of the jupyter notebook cells. To download, right click or control click and choose "save as" or follow the link and copy the text into a file and name it with the extension ipynb.
       - [Test dataset to get you started](https://github.com/amyschmid/miniterm_2018/raw/master/test_data.xlsx)
-  * Afternoon: Analysis of growth data II and CFU counting (Cullen, Rylee)
-      - [Halobacterium Growth Data group 1](file link)
-      - [Halobacterium Growth Data group 2](file link)
+  * Afternoon: Analysis of growth data II (Cullen, Rylee)
+      - [Haloferax growth data](https://github.com/amyschmid/miniterm_2018/blob/master/20180216_Miniterm_20180219.xls)
   * Homework:
     - Continue analyzing your growth and CFU data
 
 ## Tue, Feb 20
  
   * Morning: Introduction to ImageJ and MicrobeJ microscopy analysis (Katie)
-  * Afternoon: Microscopy image analysis and quantitation (Katie)
+  * Afternoon: Microscopy image analysis and quantitation, CFU quantitation (Katie, Cindy will drop off after lunch)
     * [Haloferax images - AM group](https://drive.google.com/drive/folders/1TrkP-GXjDPMKIMess4okgRsDQ6BKw4ME?usp=sharing)
     * [Haloferax images - PM group](https://drive.google.com/drive/folders/1aOHf9Gc-iPM5KPsqLHzcDz0q3IcpkVdo?usp=sharing)
   * Homework
