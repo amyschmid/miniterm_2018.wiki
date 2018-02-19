@@ -65,6 +65,10 @@
 ## Tue, Feb 20
  
   * Morning: Introduction to ImageJ and MicrobeJ microscopy analysis (Katie)
+    *[Image Analysis with MicrobeJ](https://github.com/amyschmid/miniterm_2018/blob/master/Image%20Analysis%20with%20MicrobeJ.pdf)
+    *[How to make a histogram in R](https://github.com/amyschmid/miniterm_2018/blob/master/How%20to%20Make%20a%20Histogram%20in%20R.pdf)
+    *[How to make a boxplot in R](https://github.com/amyschmid/miniterm_2018/blob/master/How%20to%20Make%20a%20Boxplot%20in%20R.pdf)
+    *[Statistics!](https://github.com/amyschmid/miniterm_2018/blob/master/How%20to%20perform%20a%20Student%E2%80%99s%20t-test%20in%20R.pdf)
   * Afternoon: Microscopy image analysis and quantitation, CFU quantitation (Katie, Cindy will drop off after lunch)
     * [Haloferax images - AM group](https://drive.google.com/drive/folders/1TrkP-GXjDPMKIMess4okgRsDQ6BKw4ME?usp=sharing)
     * [Haloferax images - PM group](https://drive.google.com/drive/folders/1aOHf9Gc-iPM5KPsqLHzcDz0q3IcpkVdo?usp=sharing)
