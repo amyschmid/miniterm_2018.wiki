@@ -95,4 +95,4 @@
     - Finish your poster by midnight (Confirm with Dr. Sheck)
 
 ## Fri, Feb 23
-  * Poster session -  1:30 - 3:00 pm, NCSSM (main hallway)
+  * Poster session -  1:30 - 3:00 pm, NCSSM (Reynolds Breezeway on the 1st floor, right down the hallway from the main entrance)
