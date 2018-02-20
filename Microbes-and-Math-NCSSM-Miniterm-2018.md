@@ -79,7 +79,7 @@
 
   * Morning: Finish data analysis (Angie, Cullen)
     * CFU and growth data
-    * [Notebook on Initial Growth Data Analysis](https://github.com/amyschmid/miniterm_2018/raw/master/Initial_Analysis.ipynb)
+    - [Notebook on Initial Growth Data Analysis] -- This link is json code and contains all of the jupyter notebook cells. To download, right click or control click and choose "save as" or follow the link and copy the text into a file and name it with the extension ipynb.(https://github.com/amyschmid/miniterm_2018/raw/master/Initial_Analysis.ipynb)
     * Image analysis
   * Afternoon: Finish data analysis and work on posters (Angie)
   * Homework
@@ -89,7 +89,7 @@
 ## Thur, Feb 22
 
   * Morning: Work on posters (Rylee)
-    * [Example Poster](https://github.com/amyschmid/miniterm_2018/raw/master/MPHR_Roth_Poster_v1.pdf)
+    - [Example Poster](https://github.com/amyschmid/miniterm_2018/raw/master/MPHR_Roth_Poster_v1.pdf)
   * Afternoon: Work on posters (Cullen)
   * Homework
     - Finish your poster by midnight (Confirm with Dr. Sheck)
