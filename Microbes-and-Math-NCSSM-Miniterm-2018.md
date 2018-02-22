@@ -92,7 +92,7 @@
     - [Example Poster](https://github.com/amyschmid/miniterm_2018/raw/master/MPHR_Roth_Poster_v1.pdf)
   * Afternoon: Work on posters (Cullen)
   * Homework
-    - Finish your poster by *5pm*. Send your final poster as a *PDF* to Angie: angie.vreugdenhil@duke.edu. No larger than 3x4 feet in size.
+    - Finish your poster by _5pm_. Send your final poster as a _PDF_ to Angie: angie.vreugdenhil@duke.edu. No larger than 3x4 feet in size.
 
 ## Fri, Feb 23
   * Poster session -  1:30 - 3:00 pm, NCSSM (Reynolds Breezeway on the 1st floor, right down the hallway from the main entrance)
